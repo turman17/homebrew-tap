@@ -9,6 +9,7 @@ Personal Homebrew tap.
 | `domovy` | [Domovy](https://github.com/turman17/Domovy): tidy up after AI coding agents (sessions, archives, disk) |
 
 ```bash
+brew trust turman17/tap   # once; recent Homebrew asks you to trust third-party taps
 brew install --cask turman17/tap/finderconvert
 brew install --cask turman17/tap/markpeek
 brew install --cask turman17/tap/domovy
