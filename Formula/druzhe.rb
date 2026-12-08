@@ -1,35 +1,35 @@
 class Druzhe < Formula
   desc "AI browser agent for your own Chrome that asks before anything is sent"
   homepage "https://turman17.github.io/Druzhe-website/"
-  version "0.1.1"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/turman17/druzhe/releases/download/v0.1.1/bagent-aarch64-apple-darwin.tar.xz"
-      sha256 "d941e65a23a1f02c96a4d6ea1d7aa9e161f90050130af808aba21d21617cfce3"
+      url "https://github.com/turman17/druzhe/releases/download/v0.1.2/bagent-aarch64-apple-darwin.tar.xz"
+      sha256 "65fe4d0b573b3b06360ff3341474b616bca24aba82c99b3ae9484bd19a06c302"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/turman17/druzhe/releases/download/v0.1.1/bagent-x86_64-apple-darwin.tar.xz"
-      sha256 "1f37a3fa280d2292169fb06b80970fd777cc30b78c902b5ecc3cacabea01012d"
+      url "https://github.com/turman17/druzhe/releases/download/v0.1.2/bagent-x86_64-apple-darwin.tar.xz"
+      sha256 "6c9776de5ef99c179dec3edca80de03d343612ff740caf69ce862d12e5d7e21b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/turman17/druzhe/releases/download/v0.1.1/bagent-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "eb37e4dee36c3fd5f59895fdd79bfbfc15c13fe37f60f26d6d61d1c46882a398"
+      url "https://github.com/turman17/druzhe/releases/download/v0.1.2/bagent-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7cc2fcbf9d84a9631555413af0c25e6898b2343794c092f9eb1d1e9aac5c2588"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/turman17/druzhe/releases/download/v0.1.1/bagent-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "96258ac9e515c044a32a7604b3bb886536e447a181be4c81c7de2e19ee1340ba"
+      url "https://github.com/turman17/druzhe/releases/download/v0.1.2/bagent-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fe34426985f99791fec3924469afa1e433430a06427b83822809dfb2ca412b1e"
     end
   end
   license "Apache-2.0"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin": {},
+    "aarch64-apple-darwin":      {},
     "aarch64-unknown-linux-gnu": {},
-    "x86_64-apple-darwin": {},
-    "x86_64-unknown-linux-gnu": {}
-  }
+    "x86_64-apple-darwin":       {},
+    "x86_64-unknown-linux-gnu":  {},
+  }.freeze
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
@@ -69,5 +69,16 @@ class Druzhe < Formula
     # Install any leftover files in pkgshare; these are probably config or
     # sample files.
     pkgshare.install(*leftover_contents) unless leftover_contents.empty?
+  end
+
+  def caveats
+    <<~EOS
+      Finish setting up Druzhe:
+        druzhe
+      opens the dashboard and connects Claude Code, Codex, Gemini CLI and Antigravity.
+
+      Then add the Druzhe extension to Chrome:
+        https://chromewebstore.google.com/detail/oemdeijodppippofjpfebpjdbomgocln
+    EOS
   end
 end
