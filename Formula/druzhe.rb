@@ -1,25 +1,25 @@
 class Druzhe < Formula
   desc "AI browser agent for your own Chrome that asks before anything is sent"
   homepage "https://turman17.github.io/Druzhe-website/"
-  version "0.1.2"
+  version "0.1.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/turman17/druzhe/releases/download/v0.1.2/bagent-aarch64-apple-darwin.tar.xz"
-      sha256 "65fe4d0b573b3b06360ff3341474b616bca24aba82c99b3ae9484bd19a06c302"
+      url "https://github.com/turman17/druzhe/releases/download/v0.1.3/bagent-aarch64-apple-darwin.tar.xz"
+      sha256 "04aa01caf84231002c1d59a4261232c86ba915f94d70f7674271cc1bfc433f76"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/turman17/druzhe/releases/download/v0.1.2/bagent-x86_64-apple-darwin.tar.xz"
-      sha256 "6c9776de5ef99c179dec3edca80de03d343612ff740caf69ce862d12e5d7e21b"
+      url "https://github.com/turman17/druzhe/releases/download/v0.1.3/bagent-x86_64-apple-darwin.tar.xz"
+      sha256 "37d8e2d1cbdf1e59536a3a2a3e52aff9be9dff3100b1f94e58b8c5b6e7a8129c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/turman17/druzhe/releases/download/v0.1.2/bagent-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "7cc2fcbf9d84a9631555413af0c25e6898b2343794c092f9eb1d1e9aac5c2588"
+      url "https://github.com/turman17/druzhe/releases/download/v0.1.3/bagent-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4a3dc03a0ff3ebd035d630b22cd262a2c146e45c9f14cc9a9bf239572adb55f9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/turman17/druzhe/releases/download/v0.1.2/bagent-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "fe34426985f99791fec3924469afa1e433430a06427b83822809dfb2ca412b1e"
+      url "https://github.com/turman17/druzhe/releases/download/v0.1.3/bagent-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ec82269d1f1e23d19bb1245d257d507c10f22762cd3877ab55bc8b7372f819a4"
     end
   end
   license "Apache-2.0"
