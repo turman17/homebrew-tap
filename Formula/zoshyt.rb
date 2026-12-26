@@ -11,8 +11,9 @@ class Zoshyt < Formula
 
   def install
     python = formula_opt_bin("python@3.13")/"python3.13"
-    system "uv", "venv", "--python", python, libexec
-    pip = ["uv", "pip", "install", "--python", libexec/"bin/python", "--link-mode", "copy"]
+    uv = formula_opt_bin("uv")/"uv"
+    system uv, "venv", "--python", python, libexec
+    pip = [uv, "pip", "install", "--python", libexec/"bin/python", "--link-mode", "copy"]
     # The versions the tests ran with, checked by hash.
     system(*pip, "--require-hashes", "--only-binary", ":all:", "-r", "requirements.lock")
     system(*pip, "--no-deps", buildpath)
