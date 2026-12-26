@@ -2,8 +2,8 @@
 class Zoshyt < Formula
   desc "Terminal pane that shows what your coding agent makes"
   homepage "https://github.com/turman17/zoshyt"
-  url "https://github.com/turman17/zoshyt/releases/download/v0.1.1/zoshyt-0.1.1.tar.gz"
-  sha256 "a8f4e1535c4806c50376a532dc0ede8fac78a0eed823b4091d24a0bbe44f7910"
+  url "https://github.com/turman17/zoshyt/releases/download/v0.1.2/zoshyt-0.1.2.tar.gz"
+  sha256 "85513b96137c44e1294cb77381307e37bf57b696b675f4ae606d570793cc70c3"
   license "MIT"
 
   depends_on "uv" => :build
