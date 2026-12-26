@@ -18,9 +18,11 @@ brew install --cask turman17/tap/domovy
 | Formula | Tool |
 |---|---|
 | `druzhe` | [Druzhe](https://github.com/turman17/druzhe): AI browser agent for your own Chrome that asks before anything is sent |
+| `zoshyt` | [Zoshyt](https://github.com/turman17/zoshyt): terminal pane that shows what your coding agent makes |
 
 ```bash
 brew install turman17/tap/druzhe
+brew install turman17/tap/zoshyt
 ```
 
 After installing (thanks Apple), clear the quarantine flag once, since the apps aren't notarized:
